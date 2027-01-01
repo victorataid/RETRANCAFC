@@ -1,0 +1,8 @@
+c=55
+v=9.2
+n=10472445
+apk=55
+av=9.2
+it=200000
+sal=fe80d7b3a1abac6fedce654cc0f7003d
+prova=6be2935dbb6a1cd9907c6d18bc65cbbcf58e7047777ac32b654fe8441d6f24513f6fd3e0
